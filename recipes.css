@@ -146,6 +146,12 @@ body{
     background-size: cover;
     background-position: center;
     margin-top: 20px;
+    font-size: 50px;;
+     text-align: center;
+     color: #614735;
+    font-family: bodoni book, serif;
+   
+   
 }
 .ingredients-instructions a{
     font-size: 30px;
@@ -155,6 +161,7 @@ body{
     text-decoration: none;
     margin-left: 360px;
     text-align: center;
+    
 
 }
 .ingredients-instructions p{

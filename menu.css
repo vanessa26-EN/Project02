@@ -202,7 +202,7 @@ body{
 
 .button{
     background-color: #8F2C1E;
-    color: #fff;
+    color: #ebc2c2;
     padding: 10px 20px;
     border: none;
     border-radius: 5px;
@@ -293,3 +293,58 @@ body{
     border-radius: 10px;
     box-sizing: border-box;
 }
+.add-to-cart {
+    background-color: #8F2C1E;
+    color: #ebc2c2;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    font-family: Bodoni Book, serif;
+    margin-bottom: 20px;
+}
+.add-to-cart:hover {
+    background-color: #736165;
+}   
+.item .add-to-cart {
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+.cart-icon{
+    position:relative;
+    display:inline-block;
+    font-size:19px;
+    border-radius:20px;
+    padding:5px;
+    background-color:#D6A9B5;
+}
+.cart-icon a{
+    text-decoration:none;
+    color:#614735;
+}
+.cart-count{
+    position:absolute;
+    top:2px;
+    right:-30px;
+    background-color:#8F2C1E;
+    color:#ebc2c2;
+    border-radius:50%;
+    padding:2px 6px;
+    font-size:18px;
+    width: 10px;
+    height: 20px;
+}   
+.cart-container{
+    text-align: center;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    padding: 20px;
+    border: 3px solid #736165;
+    text-align: center;
+    background-image: url(images/bow1.jpeg);
+    background-size: cover;
+    background-position: center;
+    min-height: 120px;
+}
+
