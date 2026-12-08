@@ -104,6 +104,21 @@ body{
     border: 3px solid #736165;
     object-fit: cover;
 }
-more-info{
+.more-info{
     display: none;}
 
+    .back-to-top{
+    position: relative;
+    bottom:60px;
+    padding:10px 15px;
+    left:5px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-family: bodoni book, serif; 
+    color:#8F2C1E;
+    background-color:#F7ECED
+
+}
+.back-to-top:hover{
+    background-color: #614735;
+}

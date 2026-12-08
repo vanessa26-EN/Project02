@@ -64,9 +64,10 @@ body{
     padding: 20px;
     border: 3px solid #736165;
     text-align: center;
-    background-image: url(images/bow1.jpeg);
+      background-image: url(images/bow1.jpeg);
     background-size: cover;
     background-position: center;
+
     min-height: 80vh;
 }
 .welcome h1{
@@ -149,18 +150,20 @@ p{
     border-radius: 60px;
     height: 200px;
     width: 60px;
-    background-color: #F7ECED ;
     text-align: center;
-    flex:0 1 30%;}
-
+    flex:0 1 30%;
+}
 
 .gallery p{
-    font-size: 14px;
-    color: #614735;
-    text-align: center;
-    display: flex;
+    font-size: 13px;
+    color: #F7ECED;
     font-family: bodoni book, serif;
-    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    background-color: #8F2C1E;
+    border-radius: 10px;
+    margin-top: 10px;
+    padding: 3px;
 
 }
     
@@ -250,4 +253,19 @@ input[type=sumbit]{
     flex: 100%;
     min-width: 100%;
   }
+}
+.back-to-top{
+    position: relative;
+    bottom:50px;
+    padding:10px 15px;
+    left:20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-family: bodoni book, serif; 
+    color:#8F2C1E;
+    background-color:#F7ECED
+
+}
+.back-to-top:hover{
+    background-color: #614735;
 }
