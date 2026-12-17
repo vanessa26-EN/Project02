@@ -175,8 +175,8 @@ p{
     }}
 @media only screen and (max-width: 1000px) {
 
-    .favorites,.welcome,.header{
-        width: 70%;
+    .favorites,.welcome{
+        width: 100%;
         margin: 7px 0;
     }
 }
