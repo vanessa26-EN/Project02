@@ -36,10 +36,11 @@ padding-left: 2px;
     display: flex;
     align-items: center;
     gap: 30px;
-    padding: 20px;
     font-weight: bold;
     font-family: bodoni book, serif;
     font-style: italic;
+    padding-right: 2px;
+
 
 }
 .nav-left a, .nav-right a{
