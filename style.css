@@ -169,8 +169,8 @@ p{
     
 @media only screen and (max-width: 600px) {
     .gallery img{
-        width: 60%;
-        height: 110px;
+        width: 70%;
+        height: 100px;
         object-fit: cover;
     }}
 @media only screen and (max-width: 1000px) {
