@@ -167,15 +167,16 @@ p{
 
 }
     
-@media only screen and (max-width: 700px) {
+@media only screen and (max-width: 600px) {
     .gallery img{
-        width: 60%;
-        height: 150px;
+        width: 70%;
+        height: 130px;
+        object-fit: cover;
     }}
 @media only screen and (max-width: 1000px) {
 
     .favorites{
-        width: 40.999%;
+        width: 48;
         margin: 7px 0;
 
     }
